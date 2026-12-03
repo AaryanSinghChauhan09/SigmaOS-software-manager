@@ -1,6 +1,6 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Software Manager
-// Software installation and management inspired by Arch (pacman), Debian (apt), and CachyOS
+// Software installation and management SigmaOS-native component
 
 extern crate alloc;
 

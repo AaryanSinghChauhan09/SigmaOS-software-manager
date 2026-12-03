@@ -1,5 +1,5 @@
-// SPDX-License-Identifier: Apache-2.0
-//! SigmaOS-software-manager — SigmaOS software-manager component inspired by Linux Mint / Omarchy / Arch Linux.
+// SPDX-License-Identifier: GPL-3.0-or-later
+//! SigmaOS-software-manager — SigmaOS software-manager component SigmaOS-native component
 //!
 //! Registry of named entries with fail-fast duplicate/missing handling.
 //! Principles: single responsibility, fail-fast, defensive programming,

@@ -11,3 +11,9 @@ principles = ["DRY", "KISS", "SOLID", "Arrange-Act-Assert", "Pristine-Sources"]
 status = "Implemented"
 test_evidence = "5 tests (4 unit + 1 integration) passing with cargo test --offline"
 next_milestone = "Hardware and runtime integration"
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-app-manager"
+date = "2026-12-07"
+note = "Generated scaffold stub; working implementation already exists in SigmaOS-app-manager. Repo archived (reversible via unarchive)."

@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 3 source file(s), ~556 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** chore: mark consolidated into SigmaOS-app-manager (scaffold stub removal) (2026-12-07)
+- **Last commit:** docs: add current working and connection status (2026-12-12)
 - **Working tree:** clean
 
 ## Connection status

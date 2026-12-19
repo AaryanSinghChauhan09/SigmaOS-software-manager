@@ -1,6 +1,6 @@
 ---
 name: sigmaos-software-manager-maintenance
-description: Maintain SigmaOS-software-manager (system): GUI/CLI software store (search, install, remove)
+description: "Maintain SigmaOS-software-manager (system): GUI/CLI software store (search, install, remove)"
 ---
 
 # SigmaOS-software-manager Maintenance & Parity Skill

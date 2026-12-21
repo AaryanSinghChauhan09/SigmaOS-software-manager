@@ -5,6 +5,12 @@
 - **Implementation:** Rust crate — 3 source file(s), ~561 non-empty LOC
 - **Tests:** `tests/` present
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-app-manager`
+
+Generated scaffold stub; working implementation already exists in SigmaOS-app-manager. Repo archived (reversible via unarchive).
+
 ## CLI
 
 ```

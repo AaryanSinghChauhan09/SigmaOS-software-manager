@@ -3,7 +3,7 @@ name = "sigmaos_software_manager"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS software-manager component SigmaOS-native component"
+description = "GUI/CLI software store (search, install, remove)"
 
 [lib]
 name = "sigmaos_software_manager"

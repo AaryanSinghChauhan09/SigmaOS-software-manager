@@ -1,6 +1,7 @@
 [component]
 name = "SigmaOS-software-manager"
 description = "GUI/CLI software store (search, install, remove)"
+license = "GPL-3.0-or-later"
 version = "0.1.0"
 tier = 5
 

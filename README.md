@@ -1,7 +1,7 @@
 # SigmaOS-software-manager
 
 - **Description:** GUI/CLI software store (search, install, remove)
-- **Language:** Rust · **Maturity:** Consolidated
+- **Language:** rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 3 source file(s), ~561 non-empty LOC
 - **Tests:** `tests/` present
 

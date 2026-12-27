@@ -130,6 +130,26 @@ impl Registry {
     }
 }
 
+/// Backwards-compatible component handle (kept for existing callers/tests).
+#[derive(Debug, Default)]
+pub struct Component {
+    name: &'static str,
+}
+
+impl Component {
+    /// Create the component handle.
+    pub fn new() -> Self {
+        Self {
+            name: "SigmaOS Component",
+        }
+    }
+
+    /// Component label.
+    pub fn name(&self) -> &'static str {
+        self.name
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -172,25 +192,5 @@ mod tests {
             Registry::new().register("  ", "v"),
             Err(RegistryError::EmptyKey)
         );
-    }
-}
-
-/// Backwards-compatible component handle (kept for existing callers/tests).
-#[derive(Debug, Default)]
-pub struct Component {
-    name: &'static str,
-}
-
-impl Component {
-    /// Create the component handle.
-    pub fn new() -> Self {
-        Self {
-            name: "SigmaOS Component",
-        }
-    }
-
-    /// Component label.
-    pub fn name(&self) -> &'static str {
-        self.name
     }
 }

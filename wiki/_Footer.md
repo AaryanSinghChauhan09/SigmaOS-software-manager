@@ -1,0 +1,1 @@
+**SigmaOS-software-manager** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-software-manager) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-software-manager/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)

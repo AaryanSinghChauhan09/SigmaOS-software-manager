@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: GUI/CLI software store (search, install, remove)
- GUI/CLI software store (search, install, remove)
+ SigmaOS component: GUI/CLI software store (search, install, remove)
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"

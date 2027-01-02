@@ -1,6 +1,7 @@
 ## SigmaOS-software-manager
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-software-manager — Development Plan
 - [software-manager_Wiki](software-manager_Wiki.md) — SigmaOS-software-manager Component Wiki
 
 ## Fleet

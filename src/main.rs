@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! sigmaos-software-manager — registry CLI with persistent key/value store.
 //!
 //! Commands:
